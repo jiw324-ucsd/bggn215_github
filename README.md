@@ -15,6 +15,8 @@ My classwork from BGGN213 at UCSD.
 
 - [Class 10: Halloween Project](Class10/class10.md)
 
+- [Class 11: Alphafold structure prediction](class11/class11.html)
+
 - [Class 12](Class12/class12.md)
 
 - [Class 17 Part 2](class17part2/class17p2.md)
