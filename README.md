@@ -3,8 +3,16 @@ My classwork from BGGN213 at UCSD.
 
 ## Contents
 
--Class 5: [Data viz with ggplot](Class05/Class05.pdf)
+- [Class 05: Data Visualization](Class05/class05.md)
 
--Class 6: [R functions, CRNAN and Bioconductor] ()
+- [Class 06: R Functions](class06/Class06.md)
 
--Class 7: [Machine Learning Part 1] ()
+- [Class 07: Machine Learning](Class07/Class07.md)
+
+- [Class 08: Machine Learning Mini-Project](Class08/class08.md)
+
+- [Class 10: Halloween Project](Class10/class10.md)
+
+- [Class 12](Class12/class12.md)
+
+- [Class 17 Part 2](class17part2/class17p2.md)
