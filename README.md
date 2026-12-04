@@ -11,6 +11,8 @@ My classwork from BGGN213 at UCSD.
 
 - [Class 08: Machine Learning Mini-Project](Class08/class08.md)
 
+- [Class 09](class09/CLASS%209%20PART%202.html)
+
 - [Class 10: Halloween Project](Class10/class10.md)
 
 - [Class 12](Class12/class12.md)
